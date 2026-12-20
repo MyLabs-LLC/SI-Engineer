@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# UdaPlay project
+!Code/project/starter/lib/
+!Code/project/starter/lib/*.py
+Code/project/starter/chromadb/
